@@ -14,6 +14,6 @@ Para ello nos vamos a la parte de **Spring Initializr** ahí se puede crear el p
 
 ## En visual studio code 
 
-![Logo de Spring Boot](./imagenes/visual.png)
+<img src="./imagenes/visual.png" alt="Logo de Spring Boot" width="300">
 
 
