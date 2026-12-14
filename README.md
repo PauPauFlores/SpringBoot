@@ -1,22 +1,27 @@
-# SpringBoot
+# Spring Boot
 
-* CARACTERÍSTICAS 
+## Características principales
 
-- INYECCIÓN DE DEPENDENCIAS 
-- MODELO VISTA CONTROLADOR 
-- API RESTFUL
-- PROGRAMACIÓN REACTIVA WEB FLUX
-- PROGRAMACIÓN ORIENTADA A ASPECTOS AOP 
-- SPRING SECURITY JWT 
-- SPRING DATA JPA , VALIDACIÓN , SEGURIDAD , JUNIT5, MICROSERVICIOS, CLOUD 
+- **Inyección de dependencias**
+- **Modelo-Vista-Controlador (MVC)**
+- **API RESTful**
+- **Programación reactiva con Spring WebFlux**
+- **Programación orientada a aspectos (AOP)**
+- **Spring Security y JWT**
+- **Spring Data JPA**
+- **Validación de datos**
+- **Seguridad**
+- **Pruebas con JUnit 5**
+- **Microservicios**
+- **Spring Cloud**
 
-* OTROS TEMAS 
-- DEPLOY EN AWS EC2
-- ANGULAR Y REACT
-- THYMELEAF 
-- EXPORTAR PDF Y XLS 
-- PROGRAMACIÓN FUNCIONAL Y REACTIVA CON REACTOR 
-- SPRING DATA MONGO 
-- SUBIDA DE ARCHIVOS 
-- BOOTSTRAP 
+## Otros temas
 
+- **Despliegue en AWS EC2**
+- **Integración con Angular y React**
+- **Thymeleaf**
+- **Exportación a PDF y XLS**
+- **Programación funcional y reactiva con Reactor**
+- **Spring Data MongoDB**
+- **Subida de archivos**
+- **Bootstrap**
