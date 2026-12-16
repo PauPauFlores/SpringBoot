@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-SpringbootWebApplication<com.anapaula.curso.springboot.webapp-springboot-web>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.anapaula.curso.springboot.webapp.springboot_web.SpringbootWebApplication",
+            "projectName": "com.anapaula.curso.springboot.webapp-springboot-web",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
